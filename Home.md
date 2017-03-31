@@ -6,7 +6,7 @@ Salt is an opinionated collection of tools to improve the way you deal with css 
 ## Table of content
 
 1. Typography
-   1. Typefaces
+   1. [Typography](Typography - Typefaces)
    2. Sizes
    3. Line-Height / Leading
    4. Icons
