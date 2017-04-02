@@ -71,7 +71,7 @@ Now that we have prepared the typefaces with our variables, we can use easily th
 
 **Syntax**
 
-```scss
+```
 typography-typefaces({String} $font-family, {List} $typefaces);
 ```
 
