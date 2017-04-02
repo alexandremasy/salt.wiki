@@ -1,5 +1,5 @@
 1. Typography
-   1. [Typography](wiki/typography/typefaces)
+   1. [Typefaces](typefaces)
    2. [Sizes](typography/sizes.md)
    3. [Line-Height / Leading](typography/line-height.md)
    4. [Icons](typography/icons.md)
