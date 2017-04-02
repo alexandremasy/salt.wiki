@@ -1,3 +1,4 @@
+[Salt](Home)
 1. Typography
    1. [Typefaces](typefaces)
    2. [Sizes](typography/sizes.md)
