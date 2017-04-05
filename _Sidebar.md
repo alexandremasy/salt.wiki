@@ -5,5 +5,6 @@
    3. [Line-Height / Leading](typography/line-height.md)
    4. [Icons](typography/icons.md)
 
-1. Grid
-2. Colors
+2. Grid
+   1. [Breakpoints](breakpoints)
+3. Colors
