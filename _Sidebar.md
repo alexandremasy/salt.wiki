@@ -6,5 +6,5 @@
    4. [Icons](typography/icons.md)
 
 2. Grid
-   1. [Breakpoints](Grid::Breakpoints)
+   1. [Breakpoints](Grid-Breakpoints)
 3. Colors
