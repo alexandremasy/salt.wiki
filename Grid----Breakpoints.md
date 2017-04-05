@@ -1,13 +1,9 @@
-The breakpoints mixins are based on the library [include-media](http://include-media.com/). It has been adapted to accommodate the Salt way of doing. 
+The breakpoints mixins are based on the library [include-media](http://include-media.com/). It has been adapted to accommodate the Salt way of doing. This is kinda a repetition of the include-media documentation. I've included it here for convenience.
 
-## Usage
-
-This is kinda a repetition of the include-media documentation. I've included it here for convenience.
-Please be advises, some have been added, some adapted from the original one. 
+> Please be advises, some have been added, some adapted from the original one.
 
 
-
-### Basics
+## Basics
 
 The conjuction of both predefined operator and [logical disjunctions](https://en.wikipedia.org/wiki/Logical_disjunction) enabled you to write easily maintainable breakpoints. The only entry point is a mixin called `media`
 
@@ -31,7 +27,7 @@ An unlimited quantity of arguments is accepted. Each *string* argument is compos
 
 
 
-### Breakpoints
+## Breakpoints
 
 Here is the list of breakpoint available by default. These are customisable in the `_settings.scss` file. They are based on the most commonly used devices ratio available.
 
@@ -51,7 +47,7 @@ Must read on the subject:
 
 
 
-### Operators
+## Operators
 
 The use of prefined operators induces the use of a min-width or max-width media query. 
 
@@ -62,7 +58,7 @@ The use of prefined operators induces the use of a min-width or max-width media 
 
  
 
-### Supported units
+## Supported units
 
 Depending on the unit used for declaring the breakpoints, and the operator used we decrease or increase the breakpoint with an interval. 
 
@@ -77,7 +73,7 @@ Here is a list of the supported units and the related interval added or substrac
 
 
 
-### Predefined media expressions
+## Predefined media expressions
 
 Expressions containing logical disjunctions, such as [Chris Coyier's retina declaration](http://css-tricks.com/snippets/css/retina-display-media-query/), are correctly handled, even when combined with other media types or breakpoints.
 
@@ -103,7 +99,7 @@ Here is the list of available media expressions
 
 
 
-### Height based media queries
+## Height based media queries
 
 All expressions result in a `min-width` expression by default, but you can explicitly use any breakpoint with `min-height` instead
 
