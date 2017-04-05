@@ -10,7 +10,7 @@ The conjuction of both predefined operator and [logical disjunctions](https://en
 **Usage**
 
 ```scss
-@include media($conditions...){
+@include media($conditions...) {
  	@content; 
 }
 ```
