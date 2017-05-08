@@ -1,9 +1,3 @@
-# Typography - Typefaces
-
-
-
-## Importation
-
 The library provides a mixin to import both the Google fonts and the local fonts. For that matters you have to declare all the 
 
 
