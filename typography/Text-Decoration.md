@@ -13,7 +13,7 @@
 ```
 
 
-The `text-align` mixin accepts two parameters:
+The `text-decoration` mixin accepts two parameters:
 
 | Parameter   | Type     | Required     | Description                              |
 | ----------- | -------- | ------------ | ---------------------------------------- |
