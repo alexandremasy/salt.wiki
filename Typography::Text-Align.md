@@ -1,5 +1,3 @@
-# Typography // Text-Align
-
 > The text-align CSS property describes how inline content like text is aligned in its parent block element. text-align does not control the alignment of block elements, only their inline content.
 >
 > Source: [Mozilla developper](https://developer.mozilla.org/en/docs/Web/CSS/text-align)
@@ -15,7 +13,7 @@
 ```
 
 
-The mixin `text-align` accepts two parameters:
+The `text-align` mixin accepts two parameters:
 
 | Parameter   | Type     | Required     | Description                              |
 | ----------- | -------- | ------------ | ---------------------------------------- |
@@ -90,4 +88,13 @@ div{
     @include text-align(center);
   }
 }
+```
+
+
+
+**Define the alignement directly in the html**
+
+```html
+<div class=".ta-left">...</div>
+<div class=".ta-right .ta-s-center">...</div>
 ```
