@@ -1,4 +1,4 @@
-> The text-align CSS property describes how inline content like text is aligned in its parent block element. text-align does not control the alignment of block elements, only their inline content.
+> The **text-align** CSS property describes how inline content like text is aligned in its parent block element. text-align does not control the alignment of block elements, only their inline content.
 >
 > Source: [Mozilla developper](https://developer.mozilla.org/en/docs/Web/CSS/text-align)
 
