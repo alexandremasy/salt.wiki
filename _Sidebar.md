@@ -5,6 +5,7 @@
    3. [Text-Align](text-align)
    4. [Text-Decoration](text-decoration)
    5. [Text-Transform](text-transform)
+   6. [Word-Break](word-break)
 
 2. Grid
    1. [Breakpoints](Grid\Breakpoints)
