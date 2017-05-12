@@ -27,7 +27,7 @@ The `word-break` mixin accepts two parameters:
 
 Accepted values
 
-| alue        | Version |
+| Value       | Version |
 | ----------- | ------- |
 | `normal`    | `1.0`   |
 | `break-all` | `1.0`   |
