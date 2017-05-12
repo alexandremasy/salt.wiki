@@ -54,7 +54,7 @@ Accepted values
 ### Syntax
 
 ```scss
-[.|%]wb-[xxs|xs|s|m|l|xl|xxl]*-*[normal|break-all|keep-all]
+[.|%]wb-[xxs|xs|s|m|l|xl|xxl]?-?[normal|break-all|keep-all]
 ```
 
 

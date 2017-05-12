@@ -54,7 +54,7 @@ Accepted values
 ### Syntax
 
 ```scss
-[.|%]ta-[xxs|xs|s|m|l|xl|xxl]*-*[center|justify|left|right]
+[.|%]ta-[xxs|xs|s|m|l|xl|xxl]?-?[center|justify|left|right]
 ```
 
 

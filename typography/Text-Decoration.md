@@ -54,7 +54,7 @@ Accepted values
 ### Syntax
 
 ```scss
-[.|%]td-[xxs|xs|s|m|l|xl|xxl]*-*[none|justify|line-through|underline]
+[.|%]td-[xxs|xs|s|m|l|xl|xxl]?-?[none|justify|line-through|underline]
 ```
 
 

@@ -54,7 +54,7 @@ Accepted values
 ### Syntax
 
 ```scss
-[.|%]tt-[xxs|xs|s|m|l|xl|xxl]*-*[none|lowercase|uppercase|capitalize]
+[.|%]tt-[xxs|xs|s|m|l|xl|xxl]?-?[none|lowercase|uppercase|capitalize]
 ```
 
 

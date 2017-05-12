@@ -58,7 +58,7 @@ Accepted values:
 ### Syntax
 
 ```scss
-[.|%]ls-[xxs|xs|s|m|l|xl|xxl]*-*[normal|xxs|xs|s|m|l|xl|xxl]
+[.|%]ls-[xxs|xs|s|m|l|xl|xxl]?-?[normal|xxs|xs|s|m|l|xl|xxl]
 ```
 
 
