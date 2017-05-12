@@ -1,4 +1,4 @@
-> The **text-decoration** CSS property is used to set the text formatting to underline, overline, line-through or blink. Underline and overline decorations are positioned under the text, line-through over it..
+> The **text-decoration** CSS property is used to set the text formatting to underline, overline, line-through or blink. Underline and overline decorations are positioned under the text, line-through over it.
 >
 > Source: [Mozilla developper](https://developer.mozilla.org/en/docs/Web/CSS/text-decoration)
 
@@ -26,12 +26,12 @@ The `text-decoration` mixin accepts two parameters:
 
 Accepted values
 
-| $value       | Version              |
-| ------------ | -------------------- |
-| none         | Added in version 1.0 |
-| justify      | Added in version 1.0 |
-| line-through | Added in version 1.0 |
-| underline    | Added in version 1.0 |
+| $value         | Version |
+| -------------- | ------- |
+| `none`         | `1.0`   |
+| `justify`      | `1.0`   |
+| `line-through` | `1.0`   |
+| `underline`    | `1.0`   |
 
 
 
@@ -54,7 +54,7 @@ Accepted values
 ### Syntax
 
 ```scss
-[.|%]td-[xxs|xs|s|m|l|xl|xxl]-[none|justify|line-through|underline]
+[.|%]td-[xxs|xs|s|m|l|xl|xxl]*-*[none|justify|line-through|underline]
 ```
 
 

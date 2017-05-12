@@ -26,12 +26,12 @@ The `text-tranform` mixin accepts two parameters:
 
 Accepted values
 
-| $value     | Version              |
-| ---------- | -------------------- |
-| none       | Added in version 1.0 |
-| lowercase  | Added in version 1.0 |
-| uppercase  | Added in version 1.0 |
-| capitalize | Added in version 1.0 |
+| $value       | Version |
+| ------------ | ------- |
+| `none`       | `1.0`   |
+| `lowercase`  | `1.0`   |
+| `uppercase`  | `1.0`   |
+| `capitalize` | `1.0`   |
 
 
 
@@ -54,7 +54,7 @@ Accepted values
 ### Syntax
 
 ```scss
-[.|%]tt-[xxs|xs|s|m|l|xl|xxl]-[none|lowercase|uppercase|capitalize]
+[.|%]tt-[xxs|xs|s|m|l|xl|xxl]*-*[none|lowercase|uppercase|capitalize]
 ```
 
 

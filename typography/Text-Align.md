@@ -26,12 +26,12 @@ The `text-align` mixin accepts two parameters:
 
 Accepted values
 
-| $value  | Version              |
-| ------- | -------------------- |
-| center  | Added in version 1.0 |
-| justify | Added in version 1.0 |
-| left    | Added in version 1.0 |
-| right   | Added in version 1.0 |
+| alue      | Version |
+| --------- | ------- |
+| `center`  | `1.0`   |
+| `justify` | `1.0`   |
+| `left`    | `1.0`   |
+| `right`   | `1.0`   |
 
 
 
@@ -54,7 +54,7 @@ Accepted values
 ### Syntax
 
 ```scss
-[.|%]ta-[xxs|xs|s|m|l|xl|xxl]-[center|justify|left|right]
+[.|%]ta-[xxs|xs|s|m|l|xl|xxl]*-*[center|justify|left|right]
 ```
 
 
