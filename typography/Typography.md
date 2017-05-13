@@ -1,20 +1,22 @@
 Text is the main way for users to visualize content. It is the angular stone of the interaction in an application. Therefor it is important to have a typographic landscape that provides flexibility and precision. Salt provide you with a extensible set of helpers and mixins to assists you in this matters. These helpers are designed to help you applied in the creation of your application styles by reusing pre-defined rules. 
 
+
+
 ## Settings
 
 All the values behind the mixins and helpers are yours to define. It's up to your taste. 
 
 ### Syntax
 
-@TODO: Being able to disable an font extension
+The font definition setting is used by [@font-face](font-face), [font-family](font-family), [font-size](font-size), [line-height](line-height) properties. 
 
 ```scss
 (
   [name:        <string>,]?
   family:       <string>,
   typefaces:    ([<weight> <style>? default? [url | <provider>]!]#),
-  sizes:        ([<scale>: <length> <length>]#),
-  line-height:  ([<scale>: <length> <length>]#)
+  sizes:        ([<scale>: <length> | <length> <length>]#),
+  line-height:  ([<scale>: <length> | <length> <length>]#)
 );
 
 where
@@ -23,35 +25,31 @@ where
   scale =       xxs | xs | s | m | l | xl | xxl
 ```
 
-The font definition setting is used by [@font-face](font-face), [font-family](font-family), [font-size](font-size), [line-height](line-height) properties. 
 
-
-
-### Values
 
 | Property                   | Type   | Description                              |
 | -------------------------- | ------ | ---------------------------------------- |
 | `name` *optional*          | String | The name of the font set. This is value used to generate the helpers. If not provided, the `family` is used. |
 | `family` **required**      | String | The font-family name.                    |
-| `typefaces` **required**   | Map    | A map containing all the weight and associated information on how to load the font. More information in the [typeface definition](#typeface) section. |
-| `sizes` **required**       | Map    | A map containing the size definition for each scale. More information in the [size definition](#size) section |
-| `line-height` **required** | Map    | A map containing the line-height definition for each scale. More information in the [line-height definition](#line-height) section. |
+| `typefaces` **required**   | Map    | A map containing all the weight and associated information on how to load the font. More information in the [typefaces definition](#typefaces-definition) section. |
+| `sizes` **required**       | Map    | A map containing the size definition for each scale. More information in the [size definition](#sizes-definition) section |
+| `line-height` **required** | Map    | A map containing the line-height definition for each scale. More information in the [line-height definition](#line-height-definition) section. |
 
 
 
-### Typeface
+#### Typefaces definition
 
-| Property   | Description                              |
+|            | Description                              |
 | ---------- | ---------------------------------------- |
 | `weight`   | The [weight](#weight) of the declared font. |
-| `style`    | The [style](#font-style) of the declared font. |
+| `style`    | The [style](#style) of the declared font. |
 | `default`  | Set the given font as the default font. The font will be declared on the body as the font-family. |
 | `url`      | The path and file name to the font files without the extension. The generated font-face will output an include for each  available font format (`eot`,`woff`, `woff2`, `ttf`, `svg`). |
 | `provider` | One of the supported [font provider](#font-provider). |
 
 
 
-### Weight
+##### Weight
 
 Here is the list of allowed weight. Use the values listed bellow as a key in the `typefaces` map. 
 
@@ -69,7 +67,7 @@ Here is the list of allowed weight. Use the values listed bellow as a key in the
 
 
 
-### Style
+##### Style
 
 Here is the list of the allowed font-style. 
 
@@ -81,7 +79,7 @@ Here is the list of the allowed font-style.
 
 
 
-### Font-provider
+##### Font-provider
 
 Here is the list of the supported font-provider. 
 
@@ -92,11 +90,70 @@ Here is the list of the supported font-provider.
 
 
 
-## Default body font
+#### Sizes definition
 
-By default Salt set the native system font as the default font: San Francisco for OSX, Segoe UI for Windows, Roboto for Android in order to keep content simple and consistent across systems. You are able to override this behavior by defining one of your font as the default. Take a look at the typography font definition syntax for more information on this matter. 
+|          | Description                              |
+| -------- | ---------------------------------------- |
+| `scale`  | The scale for which the size is declared |
+| `length` | The font-size value for the given scale. If two css [length value](https://developer.mozilla.org/en-US/docs/Web/CSS/length) are provided then the first one is used as the minimum breakpoint's boundery (<=xxs) while the second one is used as the maximum breakpoint's boundery (>xxl). Everything in between is proportional. |
 
 
+
+#### Line-Height definition
+
+|          | Description                              |
+| -------- | ---------------------------------------- |
+| `scale`  | The scale for which the line-height is declared |
+| `length` | The line-height value for the given scale. If two css [length value](https://developer.mozilla.org/en-US/docs/Web/CSS/length) are provided then the first one is used as the minimum breakpoint's boundery (<=xxs) while the second one is used as the maximum breakpoint's boundery (>xxl). Everything in between is proportional. |
+
+
+
+### Example
+
+#### With the *Rubik* Google font
+
+```scss
+$heading: (
+  name: heading,
+  family:  "Rubik",
+  typefaces: (
+    normal default google,
+    bold google,
+  ),
+  sizes:(
+    xxs:    (.512,  .579),
+    xs:     (.64,   .694),
+    s:      (.8,    .833),
+    m:      (1,     1),
+    l:      (1.25,  1.2),
+    xl:     (1.563, 1.44),
+    xxl:    (1.953, 1.728)
+  ),
+  line-height: (
+    xxs:    (1.2,   1.2),
+    xs:     (1.2,   1.2),
+    s:      (1.2,   1.2),
+    m:      (1.3,   1.2),
+    l:      (1.35,  1.3),
+    xl:     (1.4,   1.4),
+    xxl:    (1.45,  1.4)
+  )
+);
+```
+
+
+
+## Default body
+
+### Font-Family
+
+By default Salt set the native system font as the default font: *San Francisco* for *OSX*, *Segoe UI* for *Windows*, *Roboto* for *Android* in order to keep content simple and consistent across systems. You are able to override this behavior by defining one of your font as the default. Take a look at the [typeface definition](#typefaces-definition) syntax for more information on this matter. 
+
+### Font-Size
+
+@TODO
+
+Font size set at 16px.
 
 ## Properties
 

@@ -12,7 +12,7 @@ Salt provide a way to import fonts from both providers and local fonts. Take a l
 @include font-face($typography-font-definition);
 ```
 
-
+```
 
 
 
