@@ -1,5 +1,5 @@
 [Salt](Home)
-1. Typography
+1. [Typography](typography)
    1. [Typefaces](typefaces)
    2. [Letter-Spacing](letter-spacing)
    3. [Text-Align](text-align)
