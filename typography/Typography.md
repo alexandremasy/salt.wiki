@@ -10,17 +10,17 @@ All the values behind the mixins and helpers are yours to define. It's up to you
 
 ```scss
 (
-  [name:		<string>,]?
-  family: 		<string>,
-  typefaces: 	([<weight> <style>? default? [url | <provider>]!]#),
-  sizes: 		([<scale>: <length> <length>]#),
+  [name:        <string>,]?
+  family:       <string>,
+  typefaces:    ([<weight> <style>? default? [url | <provider>]!]#),
+  sizes:        ([<scale>: <length> <length>]#),
   line-height:  ([<scale>: <length> <length>]#)
 );
 
 where
-  weight = thin | ultra-light | light | normal | medium | semi-bold | bold | extra-bold | black
-  provider = <url> | google
-  scale = xxs | xs | s | m | l | xl | xxl
+  weight =      thin | ultra-light | light | normal | medium | semi-bold | bold | extra-bold | black
+  provider =    <url> | google
+  scale =       xxs | xs | s | m | l | xl | xxl
 ```
 
 The font definition setting is used by [@font-face](font-face), [font-family](font-family), [font-size](font-size), [line-height](line-height) properties. 
