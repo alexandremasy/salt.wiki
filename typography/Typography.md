@@ -85,7 +85,7 @@ Here is the list of the allowed font-style.
 
 
 
-##### Font-provider
+##### Font-providers
 
 Here is the list of the supported font-provider. 
 
@@ -101,18 +101,15 @@ Here is the list of the supported font-provider.
 This function allows you to declare a local font set. The generated font-face will output an include for each  available font format (`eot`,`woff`, `woff2`, `ttf`, `svg`) 
 
 ```scss
-font(path, filename, format:$typography-font-formats);
+font($font-family, $path, $filename, $format: $salt-typography-font-formats);
 ```
 
-|            | Type   | Description                              |
-| ---------- | ------ | ---------------------------------------- |
-| `path`     | URL    | The path to the folder containing the font file. It can be relative or absolute. |
-| `filename` | String | The name of the font files without extension. Every font files must have the same name per weight, style. E.g: "roboto-light" |
-| `format`   | List   | A list containing the font format to use. By default `eot`,`woff`, `woff2`, `ttf`, `svg`. |
-
-
-
-------
+|               | Type   | Description                              |
+| ------------- | ------ | ---------------------------------------- |
+| `font-family` | String | The font-family for which the font is imported. |
+| `path`        | URL    | The path to the folder containing the font file. It can be relative or absolute. |
+| `filename`    | String | The name of the font files without extension. Every font files must have the same name per weight, style. E.g: "roboto-light" |
+| `format`      | Map    | A list containing the font format to use. |
 
 
 
@@ -125,20 +122,12 @@ font(path, filename, format:$typography-font-formats);
 
 
 
-------
-
-
-
 #### Line-Height definition
 
 |          | Description                              |
 | -------- | ---------------------------------------- |
 | `scale`  | The scale for which the line-height is declared |
 | `length` | The line-height value for the given scale. If two css [length value](https://developer.mozilla.org/en-US/docs/Web/CSS/length) are provided then the first one is used as the minimum breakpoint's boundery (<=xxs) while the second one is used as the maximum breakpoint's boundery (>xxl). Everything in between is proportional. |
-
-
-
-------
 
 
 
@@ -191,24 +180,25 @@ By default *Salt* set the native system font as the default font-family: *San Fr
 
 In almost every browser 16px is the standard. Therefor *Salt* set it to be 16px for consistency. This behavior can be override by re-defining the `$salt-typography-font-size` variable.
 
+### Line-Height
+
+*Salt* set the default line-height at 1.5. You can override this behavior by re-defining the `$salt-typography-line-height` variable.
+
 
 
 ## Properties
 
-1. Font-Family
-2. Font-Size
-3. [Text-Align](text-align)
-4. Color
-5. [Text-Decoration](text-decoration)
-6. [Text-Transform](text-transform)
-7. [Text-Indent](text-indent)
-8. Line-Height
-9. [Letter-Spacing](letter-spacing)
-10. [Word-Break](word-break)
-11. Font-Style
-12. Font-Weight
-
-
-
+1. Color
+2. Font-Family
+3. Font-Size
+4. Font-Style
+5. Font-Weight
+6. [Letter-Spacing](letter-spacing)
+7. Line-Height
+8. [Text-Align](text-align)
+9. [Text-Decoration](text-decoration)
+10. [Text-Transform](text-transform)
+11. [Text-Indent](text-indent)
+12. [Word-Break](word-break)
 
 
