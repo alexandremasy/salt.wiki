@@ -1,36 +1,29 @@
-Text is the main way for users to visualize content. It is the angular stone of the interaction in an application. Therefor it is important to have a typographic landscape that provides flexibility and precision. *Salt* provide you with a extensible set of helpers and mixins to assists you in this matters. These helpers are designed to help you enforcing theses rules in all the step of your application. 
+Text is the main way for users to visualize content. It is the angular stone of the interaction in an application. Therefor it is important to have a typographic landscape that provides flexibility and precision. *Salt* provide you with a extensible set of helpers and mixins to assists you in this matters. These helpers are designed to help you enforcing theses rules in all the step of your application. All the values behind the mixins and helpers are yours to define. It's up to your taste. 
 
 
 
-## Declare a font
+## Getting started
 
-In order to use a typography you have first to registrer it. For that purpose, the `set` function will assist you. 
+In order to use a font you have first to registrer it. For that purpose, the `add-font` function will assist you. This function accept one parameter a typeface definition. 
 
 ```scss
-@include set(<font>);
+@include add-font(<font> $font);
 ```
 
 
 
+### Font definition syntax
 
-
-## Settings
-
-All the values behind the mixins and helpers are yours to define. It's up to your taste. 
-
-### Syntax
-
-The font definition setting is used by [@font-face](font-face), [font-family](font-family), [font-size](font-size), [line-height](line-height) properties. You have to add the following entry to the `$salt-typography-fonts` variable.
+The font definition setting is used by [@font-face](font-face), [font-family](font-family), [font-size](font-size), [line-height](line-height) properties. Here is the formal syntax:
 
 ```scss
-$font: join($salt-typography-fonts, 
 (
   [name:        <string>,]?
   family:       <string>,
   typefaces:    ([<weight> <style>? default? [font | <provider>]!]#),
   sizes:        ([<scale>: <length> | <length> <length>]#),
   line-height:  ([<scale>: <length> | <length> <length>]#)
-));
+);
 
 where
   weight =      thin | ultra-light | light | normal | medium | semi-bold | bold | extra-bold | black
@@ -146,7 +139,7 @@ font($font-family, $path, $filename, $format: $salt-typography-font-formats);
 
 ### Example
 
-#### With the *Rubik* Google font
+#### With a Google Font: *Rubik*
 
 ```scss
 $heading: (
@@ -175,6 +168,8 @@ $heading: (
     xxl:    (1.45rem,  1.4rem)
   )
 );
+
+@include add-font($heading);
 ```
 
 
