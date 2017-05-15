@@ -178,22 +178,6 @@ $heading: (
 
 
 
-## Browser default
-
-### Font-Family
-
-By default *Salt* set the native system font as the default font-family: *San Francisco* for *OSX*, *Segoe UI* for *Windows*, *Roboto* for *Android* in order to keep content simple and consistent across systems. You are able to override this behavior by defining one of your font as the default. Take a look at the [typeface definition](#typefaces-definition) syntax for more information on this matter. 
-
-### Font-Size
-
-In almost every browser 16px is the standard. Therefor *Salt* set it to be 16px for consistency. This behavior can be override by re-defining the `$salt-typography-font-size` variable.
-
-### Line-Height
-
-*Salt* set the default line-height at 1.5. You can override this behavior by re-defining the `$salt-typography-line-height` variable.
-
-
-
 ## Properties
 
 1. Color
@@ -210,3 +194,21 @@ In almost every browser 16px is the standard. Therefor *Salt* set it to be 16px 
 12. [Word-Break](word-break)
 
 
+
+------
+
+
+
+## Browser default
+
+### Font-Family
+
+By default *Salt* set the native system font as the default font-family: *San Francisco* for *OSX*, *Segoe UI* for *Windows*, *Roboto* for *Android* in order to keep content simple and consistent across systems. You are able to override this behavior by defining one of your font as the default. Take a look at the [typeface definition](#typefaces-definition) syntax for more information on this matter. 
+
+### Font-Size
+
+In almost every browser 16px is the standard. Therefor *Salt* set it to be 16px for consistency. This behavior can be override by re-defining the `$salt-typography-font-size` variable.
+
+### Line-Height
+
+*Salt* set the default line-height at 1.5. You can override this behavior by re-defining the `$salt-typography-line-height` variable.
