@@ -7,7 +7,7 @@ Text is the main way for users to visualize content. It is the angular stone of 
 In order to use a font you have first to registrer it. For that purpose, the `add-font` function will assist you. This function accept one parameter a typeface definition. 
 
 ```scss
-@include add-font(<font> $font);
+$f: add-font(<font> $font);
 ```
 
 
@@ -142,7 +142,7 @@ font($font-family, $path, $filename, $format: $salt-typography-font-formats);
 #### With a Google Font: *Rubik*
 
 ```scss
-$heading: (
+$heading: add-font(
   name: heading,
   family:  "Rubik",
   typefaces: (
@@ -167,9 +167,7 @@ $heading: (
     xl:     (1.4rem,   1.4rem),
     xxl:    (1.45rem,  1.4rem)
   )
-);
-
-@include add-font($heading);
+));
 ```
 
 
